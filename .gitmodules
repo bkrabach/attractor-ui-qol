@@ -7,3 +7,6 @@
 [submodule "amplifier-foundation"]
 	path = amplifier-foundation
 	url = https://github.com/microsoft/amplifier-foundation.git
+[submodule "attractor-ui"]
+	path = attractor-ui
+	url = https://github.com/bkrabach/attractor-ui.git
